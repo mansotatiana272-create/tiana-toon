@@ -17,6 +17,17 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      - name: Clear previous workflow runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" --jq '.workflow_runs[].id' |
+          while read -r id; do
+            if [ "$id" != "$GITHUB_RUN_ID" ]; then
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$id" >/dev/null 2>&1 || true
+            fi
+          done
+
       - name: Check out repository
         uses: actions/checkout@v4
 
@@ -82,27 +93,3 @@ jobs:
           git add subscription.txt
           git commit -m "chore: update V2Ray subscription"
           git push
-
-      - name: Clear previous workflow runs
-        if: always()
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -x
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" --jq '.workflow_runs[].id' |
-          while read -r id; do
-            if [ "$id" != "$GITHUB_RUN_ID" ]; then
-              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$id"
-            fi
-          done
-
-      - name: Remove this run's logs
-        if: always()
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -x
-          gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || \
-          gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/logs"
