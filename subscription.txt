@@ -1,3 +1,4 @@
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?fp=qq&host=site.check-looks.space&path=%2F%3FTelegram&security=tls&sni=site.check-looks.space&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
 vless://65d3f9b3-d289-4a8e-9c87-90bba156de30@ld.235231.xyz:443?fp=chrome&host=ld.235231.xyz&security=tls&sni=ld.235231.xyz&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-gb5946.shopingggg.ir:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com#%40NamiraConfigs
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&type=ws&path=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#Namira
@@ -27,4 +28,3 @@ vless://af88bedf-98c9-4b67-a250-4b75160088b7@filecity.doccity.ir:443?encryption=
 vless://3e2bbfcd-a54e-469b-8f48-94b56e5a70a6@104.21.19.28:443?path=%2F01b6fe8d1179dfdf%3Fed%3D2560&security=tls&alpn=http%2F1.1&host=msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev&fp=chrome&type=ws&sni=msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev
 vless://e46e5fdb-6694-4e0a-8113-19af0294b17e@trn33.mobileemdad.top:443?security=reality&flow=xtls-rprx-vision&sni=delivery.mp.microsoft.com&fp=ios&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&sid=e8f4426268c05621#%40NamiraConfigs
 vless://5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503@install.bexmal.ir:8080?security=reality&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&fp=firefox&flow=xtls-rprx-vision&sni=tgju.org&sid=9aedd2b94769#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs
-vless://af88bedf-98c9-4b67-a250-4b75160088b7@powerbank.doccity.ir:443?encryption=mlkem768x25519plus.xorpub.0rtt.10blC5rv4CjMhyQz4Qz_-AO8_QXdlqCQaNPmbDbz7F8&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs
